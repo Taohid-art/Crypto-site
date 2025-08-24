@@ -1,0 +1,86 @@
+.left{
+  width: 588px;
+height: 445px;
+gap: 40px;
+opacity: 1;
+}
+.left .leftP{
+width: 168;
+height: 19;
+
+opacity: 1;
+
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+color: #99E39E;
+line-height: 120%;
+letter-spacing: -0.6px;
+
+}
+.left .h1{
+width: 588px;
+height: 258px;
+font-family: sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 72px;
+line-height: 120%;
+letter-spacing: -0.6px;
+
+
+}
+.left p{
+    font-family:sans-serif;
+font-weight: 400;
+width: 588px;
+height: 44px;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 0px;
+
+}
+.left button {background: #99E39E;
+width: 172;
+height: 48;
+color: black;
+gap: 8px;
+padding-top: 13px;
+padding-right: 24px;
+padding-bottom: 13px;
+padding-left: 24px;
+border-radius: 12px;
+
+}
+.right{
+    width: 584px;
+height: 582px;
+
+
+}
+.right .hero-img{
+width: 584;
+height: 582;
+position: relative;
+}
+.right .hero-img .card{
+    width: 227.560546875;
+height: 144;
+position: absolute;
+top: 270.85px;
+left: 8px;
+
+}
+.right .hero-img .percent{
+    width: 114;
+    position: absolute;
+height: 114;
+gap: 5.43px;
+background: #FFFFFF1A;
+box-shadow: 0px 4.07px 6.79px 0px #0000001F;
+backdrop-filter: blur(40px);
+top: 51px;
+left: 355px;
+border-radius: 8px;
+
+}
